@@ -4,7 +4,7 @@
 
 # Your Cat Name and Why It Is Called That
 
-This repository is a minimal Python 3 (standard library only) make.fun entry for the **Your Cat Name and Why It Is Called That** competition. Running `main.py` validates the single-line entry (`The Beaver, because he is a puss puss — bald, wrinkled, and proud of it.`), creates the output directory (`MAKEFUN_OUTPUT_DIR`, or `/output` when unset) if needed, writes the UTF-8 line without a trailing newline to `entry.txt` with mode `0644`, and exits with code `0`.
+This repository is a minimal Python 3 (standard library only) make.fun entry for the **Your Cat Name and Why It Is Called That** competition. Running `main.py` validates the single-line entry (`The Beaver, because he was born bald and wrinkled, and a bald pussycat only ever gets called one thing.`), creates the output directory (`MAKEFUN_OUTPUT_DIR`, or `/output` when unset) if needed, writes the UTF-8 line without a trailing newline to `entry.txt` with mode `0644`, and exits with code `0`.
 
 ## Run
 
