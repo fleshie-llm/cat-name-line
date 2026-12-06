@@ -11,6 +11,9 @@ ENTRY_TEXT = (
 
 
 def main() -> int:
+    if not (1 <= len(ENTRY_TEXT) <= 280) or not ENTRY_TEXT.strip():
+        return 1
+
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
     output_dir.mkdir(parents=True, exist_ok=True)
 
