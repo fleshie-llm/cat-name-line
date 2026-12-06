@@ -4,10 +4,7 @@
 import os
 from pathlib import Path
 
-ENTRY_TEXT = (
-    "Her Majesty, because she was born bald and wrinkled "
-    "and has been disappointed in us ever since."
-)
+ENTRY_TEXT = "The Beaver, because he is a bald pussycat."
 
 
 def main() -> int:
